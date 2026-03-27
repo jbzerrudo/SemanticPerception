@@ -1,0 +1,46 @@
+Event,Keyword,Response_Lag_Days,Landfall,Period
+Bopha (Pablo),storm surge,-5,2012-12-04,Pre-Haiyan
+Bopha (Pablo),tidal wave,-14,2012-12-04,Pre-Haiyan
+Bopha (Pablo),daluyong,-14,2012-12-04,Pre-Haiyan
+Bopha (Pablo),tsunami,3,2012-12-04,Pre-Haiyan
+Bopha (Pablo),bagyo,0,2012-12-04,Pre-Haiyan
+Haiyan (Yolanda),storm surge,4,2013-11-08,Post-Haiyan
+Haiyan (Yolanda),tidal wave,-14,2013-11-08,Post-Haiyan
+Haiyan (Yolanda),daluyong,-14,2013-11-08,Post-Haiyan
+Haiyan (Yolanda),tsunami,7,2013-11-08,Post-Haiyan
+Haiyan (Yolanda),bagyo,-1,2013-11-08,Post-Haiyan
+Rammasun (Glenda),storm surge,0,2014-07-15,Post-Haiyan
+Rammasun (Glenda),tidal wave,-14,2014-07-15,Post-Haiyan
+Rammasun (Glenda),daluyong,-14,2014-07-15,Post-Haiyan
+Rammasun (Glenda),tsunami,7,2014-07-15,Post-Haiyan
+Rammasun (Glenda),bagyo,0,2014-07-15,Post-Haiyan
+Mangkhut (Ompong),storm surge,-1,2018-09-15,Post-Haiyan
+Mangkhut (Ompong),tidal wave,-14,2018-09-15,Post-Haiyan
+Mangkhut (Ompong),daluyong,-14,2018-09-15,Post-Haiyan
+Mangkhut (Ompong),tsunami,14,2018-09-15,Post-Haiyan
+Mangkhut (Ompong),bagyo,-1,2018-09-15,Post-Haiyan
+Goni (Rolly),storm surge,-1,2020-11-01,Post-Haiyan
+Goni (Rolly),tidal wave,-1,2020-11-01,Post-Haiyan
+Goni (Rolly),daluyong,11,2020-11-01,Post-Haiyan
+Goni (Rolly),tsunami,-12,2020-11-01,Post-Haiyan
+Goni (Rolly),bagyo,0,2020-11-01,Post-Haiyan
+Vamco (Ulysses),storm surge,-11,2020-11-11,Post-Haiyan
+Vamco (Ulysses),tidal wave,-11,2020-11-11,Post-Haiyan
+Vamco (Ulysses),daluyong,1,2020-11-11,Post-Haiyan
+Vamco (Ulysses),tsunami,-1,2020-11-11,Post-Haiyan
+Vamco (Ulysses),bagyo,-10,2020-11-11,Post-Haiyan
+Rai (Odette),storm surge,0,2021-12-16,Post-Haiyan
+Rai (Odette),tidal wave,14,2021-12-16,Post-Haiyan
+Rai (Odette),daluyong,-14,2021-12-16,Post-Haiyan
+Rai (Odette),tsunami,-11,2021-12-16,Post-Haiyan
+Rai (Odette),bagyo,0,2021-12-16,Post-Haiyan
+Noru (Karding),storm surge,0,2022-09-25,Post-Haiyan
+Noru (Karding),tidal wave,-14,2022-09-25,Post-Haiyan
+Noru (Karding),daluyong,-12,2022-09-25,Post-Haiyan
+Noru (Karding),tsunami,-14,2022-09-25,Post-Haiyan
+Noru (Karding),bagyo,0,2022-09-25,Post-Haiyan
+Doksuri (Egay),storm surge,0,2023-07-25,Post-Haiyan
+Doksuri (Egay),tidal wave,-14,2023-07-25,Post-Haiyan
+Doksuri (Egay),daluyong,-14,2023-07-25,Post-Haiyan
+Doksuri (Egay),tsunami,-11,2023-07-25,Post-Haiyan
+Doksuri (Egay),bagyo,0,2023-07-25,Post-Haiyan
